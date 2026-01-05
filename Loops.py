@@ -1,6 +1,6 @@
 # FOR LOOP
-for variable in sequence:
-    statements
+# for variable in sequence:
+#     statements
 
 # print numbers from 1 to 5
 for i in range(1, 6):
@@ -31,8 +31,8 @@ for i in range(2, 11, 2):
     print(i)
 
 # WHILE LOOP
-while condition:
-    statements
+# while condition:
+#     statements
 
 # Print numbers from 1 to 5
 i = 1
